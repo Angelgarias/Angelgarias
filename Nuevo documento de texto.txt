@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Consultora de Ciencia y Tecnología | Biotech</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            color: #4A4A4A;
+            background-color: #FFFFFF;
+        }
+
+        h1, h2, h3 {
+            color: #1F3A5F;
+            margin-bottom: 10px;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        section {
+            padding: 60px 10%;
+        }
+
+        /* HERO */
+        .hero {
+            background: linear-gradient(135deg, #1F3A5F, #2F5D8C);
+            color: #FFFFFF;
+            text-align: center;
+            padding: 90px 10%;
+        }
+
+        .hero h1 {
+            color: #FFFFFF;
+            font-size: 40px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .btn-primary {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 14px 32px;
+            background-color: #FFFFFF;
+            color: #1F3A5F;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+        }
+
+        /* SECCIONES */
+        .light {
+            background-color: #E9F1F7;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background-color: #FFFFFF;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+        }
+
+        /* ESCALERA */
+        .pricing {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+        }
+
+        .price-card {
+            border: 2px solid #2F5D8C;
+            border-radius: 16px;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .price {
+            font-size: 28px;
+            font-weight: bold;
+            color: #2F5D8C;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #1F3A5F;
+            color: #FFFFFF;
+            text-align: center;
+            padding: 30px;
+        }
+
+        footer p {
+            margin: 0;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Consultora de Ciencia y Tecnología / Biotech</h1>
+    <p>
+        Optimizamos recursos y transformamos conocimiento científico-tecnológico
+        en valor económico, impacto y sostenibilidad.
+    </p>
+    <a href="#contacto" class="btn-primary">Solicitar asesoramiento</a>
+</section>
+
+<!-- PROPÓSITO -->
+<section>
+    <h2>Propósito</h2>
+    <p>
+        Acompañamos a universidades, institutos, empresas y emprendedores científicos
+        en la monetización del conocimiento, la optimización de infraestructura y
+        la generación de ingresos sostenibles.
+    </p>
+</section>
+
+<!-- PUBLICO -->
+<section class="light">
+    <h2>Público Objetivo</h2>
+    <div class="grid-3">
+        <div class="card">Universidades</div>
+        <div class="card">Institutos de Ciencia y Tecnología</div>
+        <div class="card">Grupos de Investigación</div>
+        <div class="card">Empresas</div>
+        <div class="card">Pymes Tecnológicas</div>
+        <div class="card">Emprendedores Científicos / Spin-offs</div>
+    </div>
+</section>
+
+<!-- SERVICIOS -->
+<section>
+    <h2>Áreas de Servicio</h2>
+    <div class="grid-3">
+
+        <div class="card">
+            <h3>Marketing y Publicidad Científica</h3>
+            <p>
+                Estrategias de marketing científico, publicidad especializada,
+                acompañamiento en campañas y comunicación técnica orientada a mercado.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Herramientas de Gestión</h3>
+            <p>
+                Landing pages, catálogos digitales, dashboards de gestión
+                y soporte a la comercialización de servicios tecnológicos.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Monetización del Conocimiento</h3>
+            <p>
+                Revalorización de papers, publicaciones, congresos,
+                técnicas, cursos, capacitaciones y desarrollos tecnológicos.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTENIDOS -->
+<section class="light">
+    <h2>Estrategia de Contenidos</h2>
+    <div class="grid-3">
+        <div class="card">
+            <h3>Contenidos Gratuitos</h3>
+            <p>
+                Divulgación técnica, material introductorio
+                y resúmenes de publicaciones.
+            </p>
+        </div>
+        <div class="card">
+            <h3>Contenidos Monetizables</h3>
+            <p>
+                Talleres, cursos, capacitaciones,
+                e-books y desarrollos aplicados.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ESCALERA DE VALOR -->
+<section>
+    <h2>Escalera de Valor Formativa</h2>
+    <div class="pricing">
+
+        <div class="price-card">
+            <h3>Taller</h3>
+            <p>Aprendizaje teórico–práctico</p>
+            <p>Una técnica o equipamiento</p>
+            <div class="price">$</div>
+        </div>
+
+        <div class="price-card">
+            <h3>Curso</h3>
+            <p>Formación integral</p>
+            <p>Varias técnicas o equipamientos</p>
+            <div class="price">$$</div>
+        </div>
+
+        <div class="price-card">
+            <h3>Capacitación Específica</h3>
+            <p>Formación altamente focalizada</p>
+            <p>Resolución de problemas concretos</p>
+            <div class="price">$$$</div>
+        </div>
+
+    </div>
+</section>
+
+<!-- RESULTADOS -->
+<section class="light">
+    <h2>Resultados</h2>
+    <div class="grid-3">
+        <div class="card">Monetización del conocimiento existente</div>
+        <div class="card">Optimización de infraestructura y saberes</div>
+        <div class="card">Ingresos recurrentes y sostenibilidad</div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contacto">
+    <p>Consultora de Ciencia y Tecnología / Biotech</p>
+    <p>Contacto: info@consultorabiotech.com</p>
+</footer>
+
+</body>
+</html>
